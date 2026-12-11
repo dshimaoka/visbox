@@ -113,11 +113,8 @@ switch upper(VsHostName)
     case 'MU00177020' %for wf; new MPEP pc
        RigInfo.VsDisplayAdaptor = 'Nvidia Quadro P620';
         RigInfo.MonitorType = 'Apple Ipad';
-        RigInfo.MonitorSize = 14.744; %20; % cm - short side 
-        
-        %for geometry undistortion ... "stimproblem" from vs 18/11/24
-%          RigInfo.DefaultMonitorDistance = 8;%24/7/20 %cm
-         
+        RigInfo.MonitorSize = 14.744; %38.5;%%20; % cm - short side 
+              
          %without geometry undistortion
         RigInfo.DefaultMonitorDistance = 11.5;%cm
         RigInfo.Geometry = 'Circular'; % 'Flat' or 'Circular'
@@ -131,11 +128,11 @@ switch upper(VsHostName)
         RigInfo.zpepComputerIP = '130.194.196.61';%28/10/24
         RigInfo.zpepComputerName = 'MU00189260';%28/10/24
         RigInfo.ColorChannels2Use = [0 1 1]; %27/1/26
-        RigInfo.SyncSquare.Size = 110; %25/2/26
-       
+        
         RigInfo.SyncSquare.Position = 'SouthEast';%17/9/20 
         RigInfo.SyncSquare.Type = 'flicker';
-        RigInfo.SyncSquare.Angle = 0;%50;%[deg] %%7/2/21
+        %RigInfo.SyncSquare.Angle = 0;%0%[deg] %%7/2/21
+        %RigInfo.SyncSquare.Size = 300;%60;% %25/2/26
         %RigInfo.BackgroundColor = [0 0 0];    %5/4/20 make sure syncsquare is black before exp
         
         %start waveOutput when receiving input on this port when

@@ -122,7 +122,8 @@ classdef SyncSquare
                     error('Do not understand SS.Position');
             end
 
-            SyncRect = [row1 col1 row2 col2];
+            SyncRect = [4037 1235 screenInfo.Xmax screenInfo.Ymax];%hack for undistortion
+            %[row1 col1 row2 col2];
         end
         
         function h = textureFor(SS, screenInfo, value)

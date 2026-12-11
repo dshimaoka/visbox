@@ -113,16 +113,13 @@ classdef ScreenInfo
                 %screen undistortion. added 23/7/20
                 PsychImaging('PrepareConfiguration');
                 
-                if RigInfo.DefaultMonitorDistance == 4.9
-                    undistortionFile = 'C:\Users\Experiment\Documents\MATLAB\Undistortion\IpadLandscapeUndistortion_LabRigger_490mm.mat';
-                    PsychImaging('AddTask', 'AllViews', 'GeometryCorrection',undistortionFile);
-                elseif RigInfo.DefaultMonitorDistance == 8
-                    undistortionFile = 'C:\Users\Experiment\Documents\MATLAB\Undistortion\IpadLandscapeUndistortion_LabRigger_800mm.mat';
+               if RigInfo.DefaultMonitorDistance == 11.5
+                    undistortionFile = '\\cephfs-smb-rds.erc.monash.edu\MNHS-dshi0006\Undistortion\TwoScreenUndistortion\TwoIpadUndistortion_LabRigger.mat';
                     PsychImaging('AddTask', 'AllViews', 'GeometryCorrection',undistortionFile);
                 else
                     [SI.windowPtr, SI.ScreenRect] = PsychImaging('OpenWindow', SI.WhichScreen, ...
                         [], rect, pixdepth, [], [], [], kPsychNeed16BPCFloat,[],[0 0 2048 1536]);
-                end
+               end
                 
                 [SI.windowPtr, SI.ScreenRect] = PsychImaging('OpenWindow', SI.WhichScreen, ...
                 [], rect, pixdepth, [], [], [], kPsychNeed16BPCFloat);
